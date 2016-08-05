@@ -1,4 +1,4 @@
-### Welcome to the android tracker capture wiki
+### Welcome to the android data capture wiki
 ----
 
 You can find development roadmap [[here|roadmap]]

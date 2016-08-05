@@ -2,11 +2,20 @@
 ----
 
 **Requirements:**
-  - Support of data set attributes (category combinations):
-    - Category options should be filtered out based on selected period and
-    start / end dates of category options
-  - Ask Lars about data element id and option id along value (instead of CoC)
-  - Data set indicators
-  - Validation rules
-  - Greyed out fields support
-  - Complete / Incomplete report
+  - Complete / Incomplete for data entry forms
+  - Validation in data entry forms (based on validation rules)
+  - Indicator calculations in data entry forms
+  - Comments for data values
+  - Support of coordinate value type
+  - Data set attributes:
+    - Category options should be filtered out based on selected period and start / end dates of category options
+  - Greyed out fields should be hidden
+
+**Roadmap (starting from middle of August)**
+  - (1 week) Complete / Incomplete reports
+  - (~) Validation rules
+  - (~) Indicators
+  - (1 week) Comments for data values
+  - (2 weeks) Coordinate value type support
+  - (2 weeks) Support of data set attributes
+  - (1 week) Greyed out fields should be hidden

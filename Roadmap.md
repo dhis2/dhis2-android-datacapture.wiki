@@ -19,3 +19,5 @@
   - (2 weeks) Coordinate value type support
   - (2 weeks) Support of data set attributes
   - (1 week) Greyed out fields should be hidden
+
+If you would like to track development progress see [milestone](https://github.com/dhis2/dhis2-android-datacapture/milestone/1).
